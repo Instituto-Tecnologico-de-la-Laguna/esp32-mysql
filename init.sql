@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS iot_db;
+USE iot_db;
+
+CREATE TABLE IF NOT EXISTS temperaturas (
+  id          INT AUTO_INCREMENT PRIMARY KEY,
+  dispositivo VARCHAR(50)    NOT NULL,
+  temperatura DECIMAL(5, 2)  NOT NULL,
+  humedad     DECIMAL(5, 2)  DEFAULT NULL,
+  timestamp   DATETIME       DEFAULT CURRENT_TIMESTAMP
+);
